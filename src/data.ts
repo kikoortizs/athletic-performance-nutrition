@@ -65,8 +65,25 @@ export const loads = [
 
 export const moments = ['MD-1', '3–4 h antes', '2–3 h antes', 'Durante', 'Descanso', '0–4 h después', 'Antes de dormir']
 export const snacks = [
-  ['Durante y descanso', [['Geles'], ['Dátiles con jamón y sal'], ['Dátiles con salmón ahumado'], ['Bolitas de arroz con miel'], ['Sándwiches de Nutella, mermelada o membrillo'], ['Potitos y purés de fruta'], ['Gominolas'], ['Hidrogel'], ['Sushi', 'sushi']]],
-  ['Caseros para carga', [['Pastel de arroz'], ['Brownie', 'brownie'], ['Trufas'], ['Barritas crujientes'], ['Dátiles rellenos de crema de cacahuete'], ['Banana rolls']]],
+  ['Durante y descanso', [
+    ['Geles', 'geles'],
+    ['Dátiles con jamón y sal', 'datiles-jamon'],
+    ['Dátiles con salmón ahumado', 'datiles-salmon'],
+    ['Bolitas de arroz con miel', 'bolitas-arroz-miel'],
+    ['Sándwiches de Nutella, mermelada o membrillo', 'sandwich-mermelada'],
+    ['Potitos y purés de fruta', 'potitos-fruta'],
+    ['Gominolas', 'gominolas'],
+    ['Hidrogel', 'hidrogel'],
+    ['Sushi', 'sushi'],
+  ]],
+  ['Caseros para carga', [
+    ['Pastel de arroz', 'pastel-arroz'],
+    ['Brownie', 'brownie'],
+    ['Trufas', 'trufas'],
+    ['Barritas crujientes', 'barritas-crujientes'],
+    ['Dátiles rellenos de crema de cacahuete', 'datiles-cacahuete'],
+    ['Banana rolls', 'banana-rolls'],
+  ]],
 ] as const
 
 // Las cifras corresponden a raciones orientativas, porque los PDF no fijan gramajes completos.
